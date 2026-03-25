@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://b2bxnpu5s5c78"]
+
+[ext_resource type="Script" uid="uid://cui1ch51ur3v7" path="res://pipes.gd" id="1_og227"]
+[ext_resource type="Texture2D" uid="uid://dd8g7ft8b4k00" path="res://PipeStyle1.png" id="1_r1kwc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r1kwc"]
+size = Vector2(32.25, 42)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_og227"]
+size = Vector2(32, 42)
+
+[node name="Pipes" type="Node2D" unique_id=854539832]
+script = ExtResource("1_og227")
+
+[node name="UpperPipe" type="Area2D" parent="." unique_id=1936222563]
+scale = Vector2(2, 2.5)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="UpperPipe" unique_id=1018529208]
+texture = ExtResource("1_r1kwc")
+hframes = 4
+vframes = 4
+frame = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="UpperPipe" unique_id=1070643143]
+position = Vector2(0.125, -1)
+shape = SubResource("RectangleShape2D_r1kwc")
+
+[node name="LowerPipe" type="Area2D" parent="." unique_id=1650887733]
+position = Vector2(0, 300)
+scale = Vector2(2, 1)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="LowerPipe" unique_id=435764778]
+position = Vector2(2.5, 301)
+texture = ExtResource("1_r1kwc")
+hframes = 4
+vframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LowerPipe" unique_id=932156351]
+position = Vector2(2.5, 301)
+shape = SubResource("RectangleShape2D_og227")

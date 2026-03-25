@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://becaj50x3s64m"]
+
+[ext_resource type="Script" uid="uid://cd4skp0sexbkw" path="res://menu.gd" id="1_lti8b"]
+
+[node name="Menu" type="Node2D" unique_id=1780676890]
+script = ExtResource("1_lti8b")
+
+[node name="StartGame" type="Button" parent="." unique_id=1635708312]
+offset_left = 21.0
+offset_top = 273.0
+offset_right = 210.0
+offset_bottom = 329.0
+text = "Start Game
+"
+
+[node name="QuitGame" type="Button" parent="." unique_id=147403304]
+offset_left = 373.0
+offset_top = 269.0
+offset_right = 580.0
+offset_bottom = 325.0
+text = "Quit Game
+"
+
+[connection signal="pressed" from="StartGame" to="." method="_on_start_game_pressed"]
+[connection signal="pressed" from="QuitGame" to="." method="_on_quit_game_pressed"]

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dkjjoviuk7n38"]
+
+[ext_resource type="Script" uid="uid://bx1q6u58bv07b" path="res://system.gd" id="1_m3jav"]
+[ext_resource type="PackedScene" uid="uid://becaj50x3s64m" path="res://menu.tscn" id="2_e67ep"]
+
+[node name="System" type="Node2D" unique_id=1443317801]
+script = ExtResource("1_m3jav")
+
+[node name="Menu" parent="." unique_id=1780676890 instance=ExtResource("2_e67ep")]
+
+[connection signal="quit_game" from="Menu" to="." method="_on_menu_quit_game"]
+[connection signal="start_game" from="Menu" to="." method="_on_menu_start_game"]
